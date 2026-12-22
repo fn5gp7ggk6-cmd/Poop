@@ -1,0 +1,9 @@
+{
+    "geode": "6.1.0",
+    "gd": { "ios": "2.2091" },
+    "version": "v1.0.0",
+    "id": "yourname.song-info",
+    "name": "Song Info HUD",
+    "developer": "yourname",
+    "description": "Shows the playing song, its position in ms and its channel."
+}
